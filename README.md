@@ -5,6 +5,13 @@ This project focuses on developing an **Robotic Dog** designed to assist operato
 
 The system combines **autonomous navigation, 3D mapping, mission planning, and safety features** to enable efficient monitoring with minimal human intervention. Users can also manually override the robot when needed.
 
+## Demo
+
+<p align="center">
+  <a href="docs/videos/robodog_demo.mp4"><img src="docs/videos/robodog_demo_preview.jpg" width="60%" alt="Demo video: the robot dog walking under PS4 controller control (click to play)"></a>
+</p>
+<p align="center"><sub>The robot dog walking under PS4 controller control (click to play).</sub></p>
+
 ## Key Features
 - **Autonomous Navigation:** Dynamic path planning and obstacle avoidance.  
 - **3D Mapping:** Real-time visualization of the environment.  
