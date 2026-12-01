@@ -8,9 +8,11 @@ The system combines **autonomous navigation, 3D mapping, mission planning, and s
 ## Demo
 
 <p align="center">
-  <a href="docs/videos/robodog_demo.mp4"><img src="docs/videos/robodog_demo.gif" width="60%" alt="Demo video: the robot dog walking under PS4 controller control (click for the full video)"></a>
+  <a href="docs/videos/robodog_demo.mp4"><img src="docs/videos/robodog_demo.gif" width="52%" alt="The robot dog walking on a desk under PS4 controller control (click for the full video)"></a>
+  &nbsp;
+  <a href="docs/videos/robodog_walking.mp4"><img src="docs/videos/robodog_walking.gif" width="22%" alt="The robot dog walking across the floor (click for the full video)"></a>
 </p>
-<p align="center"><sub>The robot dog walking under PS4 controller control (click for the full video).</sub></p>
+<p align="center"><sub>Left: walking on the desk under PS4 controller control. Right: walking across the floor. Click either for the full video.</sub></p>
 
 ## Key Features
 - **Autonomous Navigation:** Dynamic path planning and obstacle avoidance.  
